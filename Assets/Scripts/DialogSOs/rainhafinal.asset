@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d44e54960d4d65040959074832c1cd70, type: 3}
+  m_Name: rainhafinal
+  m_EditorClassIdentifier: 
+  lines:
+  - speaker: {fileID: 11400000, guid: b3746f5745d34324c9fbb492b3b56e65, type: 2}
+    text: 'Oh... Finalmente retornaste...
+
+'
+  - speaker: {fileID: 11400000, guid: b3746f5745d34324c9fbb492b3b56e65, type: 2}
+    text: "N\xE3o imaginei que poderia durar tanto sem ser devorado...\n"
+  - speaker: {fileID: 11400000, guid: b3746f5745d34324c9fbb492b3b56e65, type: 2}
+    text: "Mas n\xE3o esque\xE7a, sua sobreviv\xEAncia depende exclusivamente do
+      qu\xE3o \xFAtil \xE9s para o reino... \n\n"
+  - speaker: {fileID: 11400000, guid: b3746f5745d34324c9fbb492b3b56e65, type: 2}
+    text: "Por hoje \xE9 tudo, continue\_o\_bom\_trabalho...\n"

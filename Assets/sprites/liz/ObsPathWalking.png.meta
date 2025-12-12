@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: c070fd7c40a196541b98e02d9df010c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8332950365443311482
+    second: ObsPathWalking_0
+  - first:
+      213: 3855049576557612997
+    second: ObsPathWalking_1
+  - first:
+      213: -486307285219747816
+    second: ObsPathWalking_2
+  - first:
+      213: -1322955854988813816
+    second: ObsPathWalking_3
+  - first:
+      213: -4602448686364792261
+    second: ObsPathWalking_4
+  - first:
+      213: 8627679868729987419
+    second: ObsPathWalking_5
+  - first:
+      213: -1751255444397907982
+    second: ObsPathWalking_6
+  - first:
+      213: -8107139839344741549
+    second: ObsPathWalking_7
+  - first:
+      213: 2228637312510978581
+    second: ObsPathWalking_8
+  - first:
+      213: -5311193509940440503
+    second: ObsPathWalking_9
+  - first:
+      213: 6246958462501983294
+    second: ObsPathWalking_10
+  - first:
+      213: -3438572172427991326
+    second: ObsPathWalking_11
+  - first:
+      213: -8888883647590664223
+    second: ObsPathWalking_12
+  - first:
+      213: 5800636527005467866
+    second: ObsPathWalking_13
+  - first:
+      213: -5004021454191282857
+    second: ObsPathWalking_14
+  - first:
+      213: -7691938175174469499
+    second: ObsPathWalking_15
+  - first:
+      213: 5652221015200118299
+    second: ObsPathWalking_16
+  - first:
+      213: 4973240516185021646
+    second: ObsPathWalking_17
+  - first:
+      213: 1881409889397767590
+    second: ObsPathWalking_18
+  - first:
+      213: 3323188149974719407
+    second: ObsPathWalking_19
+  - first:
+      213: 1533317686205032691
+    second: ObsPathWalking_20
+  - first:
+      213: -7011056768676317630
+    second: ObsPathWalking_21
+  - first:
+      213: -13808540831361812
+    second: ObsPathWalking_22
+  - first:
+      213: 7196212371182222143
+    second: ObsPathWalking_23
+  - first:
+      213: 5819321657449854435
+    second: ObsPathWalking_24
+  - first:
+      213: 6058270856856703983
+    second: ObsPathWalking_25
+  - first:
+      213: -726797312474627237
+    second: ObsPathWalking_26
+  - first:
+      213: -4603560140204720234
+    second: ObsPathWalking_27
+  - first:
+      213: -4124286498875251040
+    second: ObsPathWalking_28
+  - first:
+      213: 7263529801635991147
+    second: ObsPathWalking_29
+  - first:
+      213: -5022493096633106153
+    second: ObsPathWalking_30
+  - first:
+      213: -1713199181376628266
+    second: ObsPathWalking_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ObsPathWalking_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 194
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6883ac0eac96b5c80800000000000000
+      internalID: -8332950365443311482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 194
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf8c3a3a23ef7530800000000000000
+      internalID: 3855049576557612997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_2
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 194
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818dac4c91a4049f0800000000000000
+      internalID: -486307285219747816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_3
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 194
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a5ed1c8aae3ade0800000000000000
+      internalID: -1322955854988813816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_4
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 194
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a6348fd41d020c0800000000000000
+      internalID: -4602448686364792261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 194
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b519073112dabb770800000000000000
+      internalID: 8627679868729987419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_6
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 194
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff91bda37a42b7e0800000000000000
+      internalID: -1751255444397907982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_7
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 194
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35370730547ad7f80800000000000000
+      internalID: -8107139839344741549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_8
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 130
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ae561f3d5bdee10800000000000000
+      internalID: 2228637312510978581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_9
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 130
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942d3a284a9da46b0800000000000000
+      internalID: -5311193509940440503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_10
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 130
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e341d04bf97a1b650800000000000000
+      internalID: 6246958462501983294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_11
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 130
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6e2e7d3dcb740d0800000000000000
+      internalID: -3438572172427991326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_12
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 130
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e77497fa6754a480800000000000000
+      internalID: -8888883647590664223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_13
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 130
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4015f2030008050800000000000000
+      internalID: 5800636527005467866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_14
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 130
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755be76fff42e8ab0800000000000000
+      internalID: -5004021454191282857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_15
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 130
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588957abbfeb04590800000000000000
+      internalID: -7691938175174469499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_16
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 66
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16300b0119b07e40800000000000000
+      internalID: 5652221015200118299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_17
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 66
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eccd9cd66ef740540800000000000000
+      internalID: 4973240516185021646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_18
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 66
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adf576835c1c1a10800000000000000
+      internalID: 1881409889397767590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_19
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 66
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabd701f3065e1e20800000000000000
+      internalID: 3323188149974719407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_20
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 66
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8231ecf40774510800000000000000
+      internalID: 1533317686205032691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_21
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 66
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24633fad309b3be90800000000000000
+      internalID: -7011056768676317630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_22
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 66
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce451ec8431fecff0800000000000000
+      internalID: -13808540831361812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_23
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 66
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b769046051ed360800000000000000
+      internalID: 7196212371182222143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_24
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 2
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e53902273262c050800000000000000
+      internalID: 5819321657449854435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_25
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 2
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe39b080f3d431450800000000000000
+      internalID: 6058270856856703983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_26
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 2
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53cd3ee1b5e9e5f0800000000000000
+      internalID: -726797312474627237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_27
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 2
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f33f4717edc10c0800000000000000
+      internalID: -4603560140204720234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_28
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 2
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6e99ad74793c6c0800000000000000
+      internalID: -4124286498875251040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_29
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 2
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e0af9eedd3dc460800000000000000
+      internalID: 7263529801635991147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_30
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 2
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711055093258c4ab0800000000000000
+      internalID: -5022493096633106153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsPathWalking_31
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 2
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d95e84eb6e7938e0800000000000000
+      internalID: -1713199181376628266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ObsPathWalking_0: -8332950365443311482
+      ObsPathWalking_1: 3855049576557612997
+      ObsPathWalking_10: 6246958462501983294
+      ObsPathWalking_11: -3438572172427991326
+      ObsPathWalking_12: -8888883647590664223
+      ObsPathWalking_13: 5800636527005467866
+      ObsPathWalking_14: -5004021454191282857
+      ObsPathWalking_15: -7691938175174469499
+      ObsPathWalking_16: 5652221015200118299
+      ObsPathWalking_17: 4973240516185021646
+      ObsPathWalking_18: 1881409889397767590
+      ObsPathWalking_19: 3323188149974719407
+      ObsPathWalking_2: -486307285219747816
+      ObsPathWalking_20: 1533317686205032691
+      ObsPathWalking_21: -7011056768676317630
+      ObsPathWalking_22: -13808540831361812
+      ObsPathWalking_23: 7196212371182222143
+      ObsPathWalking_24: 5819321657449854435
+      ObsPathWalking_25: 6058270856856703983
+      ObsPathWalking_26: -726797312474627237
+      ObsPathWalking_27: -4603560140204720234
+      ObsPathWalking_28: -4124286498875251040
+      ObsPathWalking_29: 7263529801635991147
+      ObsPathWalking_3: -1322955854988813816
+      ObsPathWalking_30: -5022493096633106153
+      ObsPathWalking_31: -1713199181376628266
+      ObsPathWalking_4: -4602448686364792261
+      ObsPathWalking_5: 8627679868729987419
+      ObsPathWalking_6: -1751255444397907982
+      ObsPathWalking_7: -8107139839344741549
+      ObsPathWalking_8: 2228637312510978581
+      ObsPathWalking_9: -5311193509940440503
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d44e54960d4d65040959074832c1cd70, type: 3}
+  m_Name: padeiro 1
+  m_EditorClassIdentifier: 
+  lines:
+  - speaker: {fileID: 11400000, guid: df2b7442ced38454b9fa9ac7edc7c1ae, type: 2}
+    text: "EIIIII! Voc\xEA que \xE9 o nosso faz-tudo??? "
+  - speaker: {fileID: 11400000, guid: df2b7442ced38454b9fa9ac7edc7c1ae, type: 2}
+    text: "Voc\xEA \xE9 bem menor que o anterior..."
+  - speaker: {fileID: 11400000, guid: df2b7442ced38454b9fa9ac7edc7c1ae, type: 2}
+    text: AH!!! Verdade!! Eu preciso de ajuda, nanico!!
+  - speaker: {fileID: 11400000, guid: df2b7442ced38454b9fa9ac7edc7c1ae, type: 2}
+    text: "Acabou minha FARINHA DE OSSO! E as farinhas vendidas na feira s\xE3o de
+      P\xC9SSIMA qualidade! E eu ofere\xE7o apenas o melhor aos meus clientes!!"
+  - speaker: {fileID: 11400000, guid: df2b7442ced38454b9fa9ac7edc7c1ae, type: 2}
+    text: Eu preciso que vc encontre 5 ossos pra eu fazer essa farinha
+  - speaker: {fileID: 11400000, guid: df2b7442ced38454b9fa9ac7edc7c1ae, type: 2}
+    text: "MAS VAI VOANDO!! Daqui a pouco minha loja abre. E se voc\xEA n\xE3o achar
+      fizer a tempo, vou ter que usar os SEUS ossos pra fazer\_farinha..."
